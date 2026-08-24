@@ -1,0 +1,9 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.6",
+  "Category": "",
+  "Description": "Original battle royale style prototype",
+  "Modules": [
+    {"Name": "FortniteStylePrototype", "Type": "Runtime", "LoadingPhase": "Default"}
+  ]
+}
